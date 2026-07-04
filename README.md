@@ -8,7 +8,7 @@
 
 Googleフォトからエクスポートした分割ZIPファイルを**解凍せずに**そのまま配置するだけで、JSONメタデータおよび写真のExif情報を解析し、正しい撮影日時を全自動で完全復元します。
 
-👉 [**画像付きの詳しい使い方マニュアル（Web版）はこちら**](https://www.zumentools.com/photos_restorer_guide.html)
+👉 [**画像付きの詳しい使い方マニュアル（Web版）はこちら**](https://www.jibundesk.com/photos_restorer_guide.html)
 
 ### **✨ 主な機能 (Features)**
 
@@ -47,7 +47,7 @@ python takeout\_date\_restorer.py
 
 Simply place your exported split ZIP files from Google Photos **without extracting them**. The tool will automatically parse the JSON metadata and Exif info to completely restore the original shooting timestamps.
 
-👉 [**Detailed Instruction Manual with Images (Web Version)**](https://www.zumentools.com/photos_restorer_guide.html)
+👉 [**Detailed Instruction Manual with Images (Web Version)**](https://www.jibundesk.com/photos_restorer_guide.html)
 
 ### **✨ Key Features**
 
