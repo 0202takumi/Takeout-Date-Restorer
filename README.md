@@ -21,7 +21,7 @@ Googleフォトからエクスポートした分割ZIPファイルを**解凍せ
 
 プログラミングの知識やインストールは一切不要です。
 
-1. 緑色の Code ボタン ＞ Download ZIP から本ツール一式をダウンロードし、解凍します。
+1. 右側の **[Releases](https://github.com/0202takumi/Takeout-Date-Restorer/releases)** ページから最新の配布用ZIPファイルをダウンロードし、解凍します。
 2. Google Takeoutで取得した分割ZIPファイル群（takeout-001.zip等）を、**絶対に解凍せずにそのまま** 1\_Put\_ZIPs\_Here フォルダに入れます。
 3. Start\_Tool.bat をダブルクリックして実行します。
 4. 処理が完了すると、2\_Restored\_Photos フォルダ内に日時が復元された写真が自動保存されます。
@@ -58,7 +58,7 @@ Simply place your exported split ZIP files from Google Photos **without extracti
 
 No programming knowledge or installation is required.
 
-1. Download the tool by clicking the green Code button > Download ZIP and extract it.
+1. Go to the **[Releases](https://github.com/0202takumi/Takeout-Date-Restorer/releases)** , download the latest package ZIP file, and extract it.
 2. Place your downloaded Google Takeout ZIP files (e.g., takeout-001.zip) into the 1\_Put\_ZIPs\_Here folder **as they are (do NOT extract them)**.
 3. Double-click Start\_Tool.bat to run the process.
 4. Once completed, your restored photos will be saved in the 2\_Restored\_Photos folder.
