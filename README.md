@@ -21,7 +21,7 @@ Googleフォトからエクスポートした分割ZIPファイルを**解凍せ
 
 プログラミングの知識やインストールは一切不要です。
 
-1. 右側の **[Releases](https://github.com/0202takumi/Takeout-Date-Restorer/releases)** ページから最新の配布用ZIPファイルをダウンロードし、解凍します。
+1. **[Releases](https://github.com/0202takumi/Takeout-Date-Restorer/releases)** ページから最新の配布用ZIPファイルをダウンロードし、解凍します。
 2. Google Takeoutで取得した分割ZIPファイル群（takeout-001.zip等）を、**絶対に解凍せずにそのまま** 1\_Put\_ZIPs\_Here フォルダに入れます。
 3. Start\_Tool.bat をダブルクリックして実行します。
 4. 処理が完了すると、2\_Restored\_Photos フォルダ内に日時が復元された写真が自動保存されます。
@@ -33,7 +33,7 @@ Googleフォトからエクスポートした分割ZIPファイルを**解凍せ
 ### **☕ 開発者を支援する**
 
 もしこのツールがあなたの大切な思い出の復元に役立ちましたら、今後のメンテナンスや開発継続のため、温かいコーヒーを1杯ごちそうしていただけると大変励みになります！**
-**[Buy Me a Coffee](https://buymeacoffee.com/0202takumi)
+**[Buy Me a Coffee](https://buymeacoffee.com/0202takumi)**
 
 ## **🇺🇸 English**
 
@@ -66,5 +66,5 @@ While this tool is designed with maximum safety in mind, please **ALWAYS back up
 ### **☕ Support the Developer**
 
 If this tool helped save your precious memories, consider buying me a coffee! Your support keeps me motivated to fix bugs and build more tools.
-**[Buy Me a Coffee](https://buymeacoffee.com/0202takumi)
+**[Buy Me a Coffee](https://buymeacoffee.com/0202takumi)**
 
