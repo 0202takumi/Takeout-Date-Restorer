@@ -30,8 +30,6 @@ Googleフォトからエクスポートした分割ZIPファイルを**解凍せ
 
 git clone \[https://github.com/0202takumi/Takeout-Date-Restorer.git](https://github.com/0202takumi/Takeout-Date-Restorer.git)  
 cd Takeout-Date-Restorer  
-# 1\_Put\_ZIPs\_Here に対象のZIPファイルを配置  
-python takeout\_date\_restorer.py
 
 ### **⚠️ 免責事項**
 
@@ -69,8 +67,6 @@ No programming knowledge or installation is required.
 
 git clone \[https://github.com/0202takumi/Takeout-Date-Restorer.git](https://github.com/0202takumi/Takeout-Date-Restorer.git)  
 cd Takeout-Date-Restorer  
-# Place your target ZIP files in '1\_Put\_ZIPs\_Here'  
-python takeout\_date\_restorer.py
 
 ### **⚠️ Disclaimer**
 
