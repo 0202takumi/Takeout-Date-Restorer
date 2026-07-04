@@ -17,7 +17,7 @@ Googleフォトからエクスポートした分割ZIPファイルを**解凍せ
 * **クロスZIPフラグメンテーション対応**: 写真本体とメタデータ(JSON)が別々のZIPファイルに分断されてしまうGoogle側の仕様(バグ)に対応。事前に全ZIPを横断スキャンして「マスターJSONデータベース」を構築します。
 * **強力なファジーマッチング**: 文字数制限による名前の切り捨てや、サフィックスの文字化け（.supplemental-metadata 等）を逆算し、JSONファイルとメディアファイルを正確に紐付けます。
 
-### **🚀 使い方 (一般ユーザー向け)**
+### **🚀 使い方**
 
 プログラミングの知識やインストールは一切不要です。
 
@@ -26,18 +26,14 @@ Googleフォトからエクスポートした分割ZIPファイルを**解凍せ
 3. Start\_Tool.bat をダブルクリックして実行します。
 4. 処理が完了すると、2\_Restored\_Photos フォルダ内に日時が復元された写真が自動保存されます。
 
-### **💻 使い方 (開発者向け / Python環境がある場合)**
-
-git clone \[https://github.com/0202takumi/Takeout-Date-Restorer.git](https://github.com/0202takumi/Takeout-Date-Restorer.git)  
-cd Takeout-Date-Restorer  
-
 ### **⚠️ 免責事項**
 
 本ツールは安全性に最大限配慮して設計されていますが、不測のエラーに備え、必ず**元のZIPファイルおよび写真データのバックアップ**を別のドライブに保管した上で、自己責任において実行してください。
 
 ### **☕ 開発者を支援する**
 
-もしこのツールがあなたの大切な思い出の復元に役立ちましたら、今後のメンテナンスや開発継続のため、温かいコーヒーを1杯ごちそうしていただけると大変励みになります！
+もしこのツールがあなたの大切な思い出の復元に役立ちましたら、今後のメンテナンスや開発継続のため、温かいコーヒーを1杯ごちそうしていただけると大変励みになります！**
+**[Buy Me a Coffee](https://buymeacoffee.com/0202takumi)
 
 ## **🇺🇸 English**
 
@@ -54,7 +50,7 @@ Simply place your exported split ZIP files from Google Photos **without extracti
 * **Cross-ZIP Fragmentation Rescue**: Solves Google's bug where a photo and its metadata (JSON) are split into completely different ZIP files by building a Master JSON Database pre-scan.
 * **Advanced Fuzzy Matching**: Accurately links JSON files to media files by reverse-engineering Google's filename truncation and suffix corruption bugs.
 
-### **🚀 How to Use (Portable Version for General Users)**
+### **🚀 How to Use**
 
 No programming knowledge or installation is required.
 
@@ -63,11 +59,6 @@ No programming knowledge or installation is required.
 3. Double-click Start\_Tool.bat to run the process.
 4. Once completed, your restored photos will be saved in the 2\_Restored\_Photos folder.
 
-### **💻 How to Use (For Developers / Python Users)**
-
-git clone \[https://github.com/0202takumi/Takeout-Date-Restorer.git](https://github.com/0202takumi/Takeout-Date-Restorer.git)  
-cd Takeout-Date-Restorer  
-
 ### **⚠️ Disclaimer**
 
 While this tool is designed with maximum safety in mind, please **ALWAYS back up your original ZIP files and photo data** to another drive before running the process. Use at your own risk.
@@ -75,4 +66,5 @@ While this tool is designed with maximum safety in mind, please **ALWAYS back up
 ### **☕ Support the Developer**
 
 If this tool helped save your precious memories, consider buying me a coffee! Your support keeps me motivated to fix bugs and build more tools.
+**[Buy Me a Coffee](https://buymeacoffee.com/0202takumi)
 
