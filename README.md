@@ -1,8 +1,8 @@
 # **📸 Takeout Date Restorer (Google Photos Timestamp Fixer)**
 
-[🇯🇵 日本語 (Japanese)](#bookmark=id.bf42s8kn0b0m) | [🇺🇸 English](#bookmark=id.7s9920ni1w74)
+[日本語 (Japanese)](#bookmark=id.bf42s8kn0b0m) | [English](#bookmark=id.7s9920ni1w74)
 
-## **🇯🇵 Japanese (日本語)**
+## **Japanese (日本語)**
 
 **Google Takeoutでダウンロードした写真や動画の日付が「今日の日付」になってしまう問題を解決する、完全ローカル環境対応の全自動・日時復元ツールです。**
 
@@ -35,7 +35,7 @@ Googleフォトからエクスポートした分割ZIPファイルを**解凍せ
 もしこのツールがあなたの大切な思い出の復元に役立ちましたら、今後のメンテナンスや開発継続のため、温かいコーヒーを1杯ごちそうしていただけると大変励みになります！
 **[Buy Me a Coffee](https://buymeacoffee.com/0202takumi)**
 
-## **🇺🇸 English**
+## **English**
 
 **A fully local, automated timestamp restoration tool that fixes the issue where photos/videos downloaded via Google Takeout lose their original dates and change to "today's date".**
 
